@@ -1,13 +1,13 @@
 {
-  "version": "0.13.0",
+  "version": "0.15.0",
   "sources": {
     "x86_64-linux": {
       "asset": "ink-linux-amd64",
-      "hash": "sha256-h8k255NCxgFng8p4P6QjR58KD2MnMEUnyZh5Gs2JbOk="
+      "hash": "sha256-E4RyvXuOqtEsHD4rQYtUAnzTlYPYgJcb1jh5OHHysxI="
     },
     "aarch64-linux": {
       "asset": "ink-linux-arm64",
-      "hash": "sha256-LTfXfvotSiNUj91Mhmw90qiPeJR4/1OwLlbJiN+nHS8="
+      "hash": "sha256-bIE5Z69xGT7qtUjDr3IJ95yptXt/eQrCX1/wnD8Di9E="
     }
   }
 }
